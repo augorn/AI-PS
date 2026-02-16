@@ -1,0 +1,47 @@
+{
+  "project": "Acid treatment ML",
+  "model_type": "RandomForestRegressor",
+  "benchmark_model_type": "GradientBoostingRegressor",
+  "trained_at_utc": "2026-02-12T20:32:56.769654+00:00",
+  "dataset_path": "data\\processed\\acid_treatment_dataset.csv",
+  "dataset_rows": 120000,
+  "target_column": "post_treatment_gain_percent",
+  "feature_columns": [
+    "acid_type",
+    "permeability_md",
+    "porosity_frac",
+    "skin_factor",
+    "reservoir_pressure_bar",
+    "water_cut_percent",
+    "bottomhole_temp_c",
+    "perforation_depth_m",
+    "acid_concentration_percent",
+    "acid_volume_m3",
+    "injection_rate_m3h",
+    "soak_time_h",
+    "pre_treatment_oil_rate_tpd"
+  ],
+  "train_size": 96000,
+  "test_size": 24000,
+  "metrics": {
+    "random_forest_test": {
+      "mae": 3.7928248038646064,
+      "rmse": 4.755729934023303,
+      "r2": 0.9635839000738816
+    },
+    "gradient_boosting_test": {
+      "mae": 3.79026376682022,
+      "rmse": 4.760237430057164,
+      "r2": 0.9635148367683349
+    },
+    "random_forest_cv_r2": {
+      "mean": 0.9622970937154106,
+      "std": 0.00010006685017915959
+    }
+  },
+  "artifacts": {
+    "model_path": "models\\model.pkl",
+    "test_predictions_path": "data\\processed\\test_predictions.csv",
+    "feature_importance_path": "models\\feature_importance.csv"
+  }
+}

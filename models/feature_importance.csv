@@ -1,0 +1,17 @@
+feature,importance
+num__permeability_md,0.6360724082351779
+num__acid_volume_m3,0.273970302256573
+num__skin_factor,0.045316135595184576
+num__pre_treatment_oil_rate_tpd,0.015661832176684473
+num__porosity_frac,0.012186779343451463
+num__water_cut_percent,0.007459282177019064
+num__acid_concentration_percent,0.003345994140340632
+num__reservoir_pressure_bar,0.0013112407388877693
+num__soak_time_h,0.0010727503288779892
+num__injection_rate_m3h,0.0008426826810210849
+num__perforation_depth_m,0.0008333077937044525
+num__bottomhole_temp_c,0.0006414257978655803
+cat__acid_type_Emulsified,0.00036574451220092137
+cat__acid_type_HCl,0.0003430034708190034
+cat__acid_type_Organic,0.0003253351645483345
+cat__acid_type_HCl_HF,0.0002517755876438308
